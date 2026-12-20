@@ -1,6 +1,6 @@
 # k-dsp-pitch
 
-K1575 · 基频估计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1575 · 基频估计 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 过零率基频(Pitch)估计器，统计信号正负过零次数换算估算基频 Hz，校验采样率与窗口长度合法性。
 
@@ -11,7 +11,7 @@ K1575 · 基频估计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import dsp_pitch;`：
 
 ```sh
-k add kense-labs/k-dsp-pitch --version "^0.1.0"
+k add kense-labs/k-dsp-pitch --version "^0.1.1"
 k lock
 k audit
 ```
