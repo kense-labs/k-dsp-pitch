@@ -1,4 +1,4 @@
-namespace core;
+namespace dsp_pitch_core;
 
 import std;
 

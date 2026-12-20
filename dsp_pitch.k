@@ -1,7 +1,7 @@
 namespace dsp_pitch;
 
 import std;
-import .internal.core;
+import .internal.dsp_pitch_core;
 
 struct PitchEstimate {
     ok:        bool = false,
@@ -30,5 +30,5 @@ fn estimate_pitch(samples: const i64[:], sample_rate: i64) -> PitchEstimate {
             zc += 1;
         }
     }
-    return PitchEstimate { ok: true, rc: 0, crossings: zc, freq_hz: core::zcr_freq_hz(zc, sample_rate, samples.len) };
+    return PitchEstimate { ok: true, rc: 0, crossings: zc, freq_hz: dsp_pitch_core::zcr_freq_hz(zc, sample_rate, samples.len) };
 }
