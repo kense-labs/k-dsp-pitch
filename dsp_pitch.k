@@ -10,14 +10,14 @@ struct PitchEstimate {
     freq_hz:   i64  = 0,
 }
 
-fn pitch_diagnostic(rc: i64) -> const u8[:] {
+inline fn pitch_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_sample_rate"; }
     if rc == 2 { return "window_too_short"; }
     return "unknown_error";
 }
 
-fn estimate_pitch(samples: const i64[:], sample_rate: i64) -> PitchEstimate {
+inline fn estimate_pitch(samples: const i64[:], sample_rate: i64) -> PitchEstimate {
     if sample_rate < 8000 || sample_rate > 192000 {
         return PitchEstimate { ok: false, rc: 1, .. };
     }
